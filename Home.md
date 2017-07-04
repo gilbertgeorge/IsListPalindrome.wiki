@@ -1,0 +1,1 @@
+Just a puzzle I was trying out and decided to make generic.  Feel free to optimize!
